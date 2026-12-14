@@ -1,0 +1,37 @@
+component: oh-map-page
+config:
+  label: Карта маршруту
+  sidebar: true
+  initialCenter: 50.445,30.521
+  initialZoom: 14
+slots:
+  default:
+    - component: oh-map-marker
+      config:
+        item: Bus1_Location
+        label: Автобус 1
+        icon: oh:bus
+        tooltip: =items.Bus1_Speed.state + " км/год, двері: " + items.Bus1_Door.state
+    - component: oh-map-marker
+      config:
+        item: Bus2_Location
+        label: Автобус 2
+        icon: oh:bus
+        tooltip: =items.Bus2_Speed.state + " км/год"
+    - component: oh-map-marker
+      config:
+        item: Bus3_Location
+        label: Автобус 3
+        icon: oh:bus
+    - component: oh-map-marker
+      config:
+        item: Stop1_Location
+        label: Зупинка Центральна
+        icon: oh:location
+        color: green
+    - component: oh-map-marker
+      config:
+        item: Stop2_Location
+        label: Зупинка Південна
+        icon: oh:location
+        color: green

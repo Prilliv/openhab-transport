@@ -1,0 +1,10 @@
+Strategies {
+    everyMinute : "0 * * * * ?"
+    everyChange
+}
+
+Items {
+    Bus1_Speed : strategy = everyChange, everyMinute, restoreOnStartup
+    Bus2_Speed : strategy = everyChange, everyMinute
+    Bus3_Speed : strategy = everyChange, everyMinute
+}

@@ -1,0 +1,164 @@
+{
+  "Bus1_Door -\u003e mqtt:topic:bus1:door": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus1",
+          "door"
+        ],
+        "uid": "mqtt:topic:bus1:door"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus1_Door"
+    }
+  },
+  "Bus1_Location -\u003e mqtt:topic:bus1:location": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus1",
+          "location"
+        ],
+        "uid": "mqtt:topic:bus1:location"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus1_Location"
+    }
+  },
+  "Bus1_Online -\u003e mqtt:topic:bus1:online": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus1",
+          "online"
+        ],
+        "uid": "mqtt:topic:bus1:online"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus1_Online"
+    }
+  },
+  "Bus1_Speed -\u003e mqtt:topic:bus1:speed": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus1",
+          "speed"
+        ],
+        "uid": "mqtt:topic:bus1:speed"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus1_Speed"
+    }
+  },
+  "Bus2_Door -\u003e mqtt:topic:bus2:door": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus2",
+          "door"
+        ],
+        "uid": "mqtt:topic:bus2:door"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus2_Door"
+    }
+  },
+  "Bus2_Location -\u003e mqtt:topic:bus2:location": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus2",
+          "location"
+        ],
+        "uid": "mqtt:topic:bus2:location"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus2_Location"
+    }
+  },
+  "Bus2_Online -\u003e mqtt:topic:bus2:online": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus2",
+          "online"
+        ],
+        "uid": "mqtt:topic:bus2:online"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus2_Online"
+    }
+  },
+  "Bus2_Speed -\u003e mqtt:topic:bus2:speed": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus2",
+          "speed"
+        ],
+        "uid": "mqtt:topic:bus2:speed"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus2_Speed"
+    }
+  },
+  "Bus3_Location -\u003e mqtt:topic:bus3:location": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "bus3",
+          "location"
+        ],
+        "uid": "mqtt:topic:bus3:location"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Bus3_Location"
+    }
+  }
+}

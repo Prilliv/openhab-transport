@@ -1,0 +1,140 @@
+{
+  "overview": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "overview",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 14, 2026, 4:16:42 PM",
+      "component": "oh-layout-page",
+      "config": {
+        "label": "Overview"
+      },
+      "slots": {
+        "default": []
+      }
+    }
+  },
+  "page_498c694c22": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "page_498c694c22",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 14, 2026, 4:55:19 PM",
+      "component": "oh-map-page",
+      "config": {
+        "initialCenter": "50.445,30.521",
+        "initialZoom": 13.0,
+        "label": "Карта маршруту",
+        "sidebar": true,
+        "tileLayer": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "tileLayerAttribution": "\u0026copy; \u003ca href\u003d\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e"
+      },
+      "slots": {}
+    }
+  },
+  "page_5ecbf974a9": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "page_5ecbf974a9",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 14, 2026, 4:23:35 PM",
+      "component": "oh-layout-page",
+      "config": {
+        "label": "Маршрут",
+        "sidebar": true
+      },
+      "slots": {}
+    }
+  },
+  "page_c6d68bffb6": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "page_c6d68bffb6",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 14, 2026, 5:06:32 PM",
+      "component": "oh-layout-page",
+      "config": {
+        "label": "Маршрут2"
+      },
+      "slots": {
+        "canvas": [],
+        "default": [],
+        "grid": [],
+        "masonry": []
+      }
+    }
+  },
+  "page_cf0eb2064f": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "page_cf0eb2064f",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 14, 2026, 5:05:40 PM",
+      "component": "oh-map-page",
+      "config": {
+        "initialCenter": "50.445,30.521",
+        "initialZoom": 13.0,
+        "label": "Карта2",
+        "sidebar": true,
+        "tileLayerProvider": "OpenStreetMap.Mapnik"
+      },
+      "slots": {
+        "default": [
+          {
+            "component": "oh-map-marker",
+            "config": {
+              "icon": "oh:bus",
+              "item": "Bus1_Location",
+              "label": "Автобус 1"
+            },
+            "slots": {
+              "default": []
+            }
+          },
+          {
+            "component": "oh-map-marker",
+            "config": {
+              "icon": "oh:bus",
+              "item": "Bus2_Location",
+              "label": "Автобус 2"
+            },
+            "slots": {
+              "default": []
+            }
+          },
+          {
+            "component": "oh-map-marker",
+            "config": {
+              "icon": "oh:bus",
+              "item": "Bus3_Location",
+              "label": "Автобус 3"
+            },
+            "slots": {
+              "default": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

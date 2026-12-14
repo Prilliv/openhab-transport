@@ -1,0 +1,37 @@
+Bridge mqtt:broker:mosquitto "MQTT Broker" [
+    host="mosquitto",
+    port=1883,
+    secure=false,
+    clientID="openhab-transport"
+]
+
+Thing mqtt:topic:bus1 "Автобус 1" (mqtt:broker:mosquitto) {
+    Channels:
+        Type location : location "Позиція" [ stateTopic="transport/bus1/location" ]
+        Type number : speed "Швидкість" [ stateTopic="transport/bus1/speed", unit="km/h" ]
+        Type string : door "Двері" [ stateTopic="transport/bus1/door" ]
+        Type switch : online "Онлайн" [ stateTopic="transport/bus1/online", on="ON", off="OFF" ]
+        Type datetime : lastUpdate "Останнє оновлення" [ stateTopic="transport/bus1/lastUpdate" ]
+}
+
+Thing mqtt:topic:bus2 "Автобус 2" (mqtt:broker:mosquitto) {
+    Channels:
+        Type location : location "Позиція" [ stateTopic="transport/bus2/location" ]
+        Type number : speed "Швидкість" [ stateTopic="transport/bus2/speed", unit="km/h" ]
+        Type string : door "Двері" [ stateTopic="transport/bus2/door" ]
+        Type switch : online "Онлайн" [ stateTopic="transport/bus2/online", on="ON", off="OFF" ]
+}
+
+Thing mqtt:topic:bus3 "Автобус 3" (mqtt:broker:mosquitto) {
+    Channels:
+        Type location : location "Позиція" [ stateTopic="transport/bus3/location" ]
+        Type number : speed "Швидкість" [ stateTopic="transport/bus3/speed", unit="km/h" ]
+        Type string : door "Двері" [ stateTopic="transport/bus3/door" ]
+        Type switch : online "Онлайн" [ stateTopic="transport/bus3/online", on="ON", off="OFF" ]
+}
+
+Thing mqtt:topic:stops "Зупинки" (mqtt:broker:mosquitto) {
+    Channels:
+        Type string : stop1board "Табло Зупинка 1" [ stateTopic="transport/stops/stop1" ]
+        Type string : stop2board "Табло Зупинка 2" [ stateTopic="transport/stops/stop2" ]
+}

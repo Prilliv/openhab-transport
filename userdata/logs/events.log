@@ -1,0 +1,678 @@
+2026-12-14 16:50:00.226 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 16:50:00.227 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T16:50:00.222027004Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 16:50:00.231 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Interval_Alert' changed from NULL to ON
+2026-12-14 16:50:00.232 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from NULL to [2026-12-14T16:50:00.222027004Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 16:50:19.432 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from NULL to CLOSED
+2026-12-14 16:50:19.434 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Online' changed from NULL to ON
+2026-12-14 16:50:19.435 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from NULL to OPEN
+2026-12-14 16:50:19.436 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Online' changed from NULL to ON
+2026-12-14 16:50:19.437 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from NULL to 50.444653,30.519826
+2026-12-14 16:50:19.439 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from NULL to 50.449722,30.523148
+2026-12-14 16:50:19.444 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Speed' changed from NULL to 34.7
+2026-12-14 16:50:19.445 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Speed' changed from NULL to 36.8
+2026-12-14 16:50:19.446 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Speed' changed from NULL to 36
+2026-12-14 16:50:19.447 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from NULL to CLOSED
+2026-12-14 16:50:19.448 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from NULL to ON
+2026-12-14 16:50:19.449 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from NULL to 50.441044,30.518179
+2026-12-14 16:50:24.423 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449722,30.523148 to 50.449345,30.522896
+2026-12-14 16:50:24.469 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444653,30.519826 to 50.444306,30.519653
+2026-12-14 16:50:24.470 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441044,30.518179 to 50.443088,30.519357
+2026-12-14 16:50:29.425 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449345,30.522896 to 50.448967,30.522645
+2026-12-14 16:50:29.428 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444306,30.519653 to 50.443959,30.519479
+2026-12-14 16:50:29.429 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443088,30.519357 to 50.445132,30.520536
+2026-12-14 16:50:29.430 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 16:50:34.427 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448967,30.522645 to 50.448589,30.522393
+2026-12-14 16:50:34.429 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443959,30.519479 to 50.443612,30.519306
+2026-12-14 16:50:34.431 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445132,30.520536 to 50.447176,30.521714
+2026-12-14 16:50:39.430 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448589,30.522393 to 50.448211,30.522141
+2026-12-14 16:50:39.432 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443612,30.519306 to 50.443265,30.519132
+2026-12-14 16:50:39.432 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447176,30.521714 to 50.449220,30.522893
+2026-12-14 16:50:44.433 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443265,30.519132 to 50.442918,30.518959
+2026-12-14 16:50:44.434 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448211,30.522141 to 50.447842,30.521921
+2026-12-14 16:50:44.435 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449220,30.522893 to 50.450100,30.523400
+2026-12-14 16:50:44.436 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Online' changed from ON to OFF
+2026-12-14 16:50:49.433 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442918,30.518959 to 50.442571,30.518785
+2026-12-14 16:50:49.435 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447842,30.521921 to 50.447482,30.521741
+2026-12-14 16:50:54.433 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447482,30.521741 to 50.447122,30.521561
+2026-12-14 16:50:54.435 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442571,30.518785 to 50.442224,30.518612
+2026-12-14 16:50:59.442 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442224,30.518612 to 50.441877,30.518438
+2026-12-14 16:50:59.445 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447122,30.521561 to 50.446762,30.521381
+2026-12-14 16:51:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 16:51:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T16:51:00.113167239Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 16:51:00.117 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T16:50:00.222027004Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15 to [2026-12-14T16:51:00.113167239Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 16:51:04.437 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446762,30.521381 to 50.446403,30.521201
+2026-12-14 16:51:04.440 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441877,30.518438 to 50.441530,30.518265
+2026-12-14 16:51:09.439 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446403,30.521201 to 50.446043,30.521021
+2026-12-14 16:51:09.443 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441530,30.518265 to 50.441183,30.518091
+2026-12-14 16:51:14.444 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 16:51:14.446 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441183,30.518091 to 50.440836,30.517918
+2026-12-14 16:51:14.447 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446043,30.521021 to 50.445842,30.520842
+2026-12-14 16:51:19.446 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445842,30.520842 to 50.445662,30.520662
+2026-12-14 16:51:19.447 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440836,30.517918 to 50.440489,30.517744
+2026-12-14 16:51:24.445 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445662,30.520662 to 50.445482,30.520482
+2026-12-14 16:51:24.490 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440489,30.517744 to 50.440142,30.517571
+2026-12-14 16:51:29.455 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445482,30.520482 to 50.445302,30.520302
+2026-12-14 16:51:29.457 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440142,30.517571 to 50.439795,30.517397
+2026-12-14 16:51:34.452 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445302,30.520302 to 50.445122,30.520122
+2026-12-14 16:51:34.453 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439795,30.517397 to 50.439448,30.517224
+2026-12-14 16:51:39.453 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445122,30.520122 to 50.444885,30.519942
+2026-12-14 16:51:39.455 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439448,30.517224 to 50.439101,30.517050
+2026-12-14 16:51:44.456 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439101,30.517050 to 50.440367,30.517788
+2026-12-14 16:51:44.458 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444885,30.519942 to 50.444525,30.519762
+2026-12-14 16:51:49.458 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444525,30.519762 to 50.444165,30.519583
+2026-12-14 16:51:49.459 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440367,30.517788 to 50.442293,30.518899
+2026-12-14 16:51:54.458 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444165,30.519583 to 50.443805,30.519403
+2026-12-14 16:51:54.459 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442293,30.518899 to 50.444219,30.520009
+2026-12-14 16:51:59.461 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443805,30.519403 to 50.443446,30.519223
+2026-12-14 16:51:59.463 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444219,30.520009 to 50.446145,30.521119
+2026-12-14 16:52:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:52:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Interval_Alert' changed from ON to OFF
+2026-12-14 16:52:04.463 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443446,30.519223 to 50.443086,30.519043
+2026-12-14 16:52:04.465 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446145,30.521119 to 50.448071,30.522230
+2026-12-14 16:52:09.464 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 16:52:09.465 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448071,30.522230 to 50.449996,30.523340
+2026-12-14 16:52:09.466 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443086,30.519043 to 50.442726,30.518863
+2026-12-14 16:52:14.467 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442726,30.518863 to 50.442367,30.518683
+2026-12-14 16:52:14.469 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449996,30.523340 to 50.450100,30.523400
+2026-12-14 16:52:19.468 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442367,30.518683 to 50.442007,30.518503
+2026-12-14 16:52:24.467 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442007,30.518503 to 50.441647,30.518324
+2026-12-14 16:52:29.470 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441647,30.518324 to 50.441287,30.518144
+2026-12-14 16:52:34.473 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441287,30.518144 to 50.440928,30.517964
+2026-12-14 16:52:39.474 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440928,30.517964 to 50.440568,30.517784
+2026-12-14 16:52:39.475 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.450033,30.523356
+2026-12-14 16:52:44.475 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440568,30.517784 to 50.440208,30.517604
+2026-12-14 16:52:44.477 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450033,30.523356 to 50.449669,30.523113
+2026-12-14 16:52:49.479 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440208,30.517604 to 50.439848,30.517424
+2026-12-14 16:52:49.480 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449669,30.523113 to 50.449305,30.522870
+2026-12-14 16:52:54.478 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439848,30.517424 to 50.439489,30.517244
+2026-12-14 16:52:54.480 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449305,30.522870 to 50.448940,30.522627
+2026-12-14 16:52:59.479 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439489,30.517244 to 50.439129,30.517064
+2026-12-14 16:52:59.485 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448940,30.522627 to 50.448576,30.522384
+2026-12-14 16:53:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:53:04.482 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439129,30.517064 to 50.440281,30.517738
+2026-12-14 16:53:04.484 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 16:53:04.485 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448576,30.522384 to 50.448212,30.522141
+2026-12-14 16:53:09.483 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440281,30.517738 to 50.442277,30.518890
+2026-12-14 16:53:09.484 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448212,30.522141 to 50.447854,30.521927
+2026-12-14 16:53:14.484 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442277,30.518890 to 50.444274,30.520041
+2026-12-14 16:53:14.486 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447854,30.521927 to 50.447507,30.521754
+2026-12-14 16:53:19.487 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444274,30.520041 to 50.446270,30.521192
+2026-12-14 16:53:19.488 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447507,30.521754 to 50.447160,30.521580
+2026-12-14 16:53:24.488 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446270,30.521192 to 50.448267,30.522343
+2026-12-14 16:53:24.489 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447160,30.521580 to 50.446813,30.521407
+2026-12-14 16:53:29.490 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448267,30.522343 to 50.450100,30.523400
+2026-12-14 16:53:29.495 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446813,30.521407 to 50.446466,30.521233
+2026-12-14 16:53:34.492 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446466,30.521233 to 50.446119,30.521060
+2026-12-14 16:53:39.496 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446119,30.521060 to 50.445886,30.520886
+2026-12-14 16:53:44.497 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445886,30.520886 to 50.445713,30.520713
+2026-12-14 16:53:44.498 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 16:53:49.503 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445713,30.520713 to 50.445539,30.520539
+2026-12-14 16:53:54.503 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445539,30.520539 to 50.445366,30.520366
+2026-12-14 16:53:59.503 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.450100,30.523400 to 50.449903,30.523269
+2026-12-14 16:53:59.504 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445366,30.520366 to 50.445192,30.520192
+2026-12-14 16:54:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:54:04.508 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449903,30.523269 to 50.449525,30.523017
+2026-12-14 16:54:04.510 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445192,30.520192 to 50.445019,30.520019
+2026-12-14 16:54:09.511 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445019,30.520019 to 50.444690,30.519845
+2026-12-14 16:54:09.512 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449525,30.523017 to 50.449147,30.522765
+2026-12-14 16:54:14.512 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449147,30.522765 to 50.448770,30.522513
+2026-12-14 16:54:14.514 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444690,30.519845 to 50.444343,30.519672
+2026-12-14 16:54:19.513 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448770,30.522513 to 50.448392,30.522261
+2026-12-14 16:54:19.515 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444343,30.519672 to 50.443996,30.519498
+2026-12-14 16:54:24.512 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448392,30.522261 to 50.448014,30.522010
+2026-12-14 16:54:24.553 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443996,30.519498 to 50.443649,30.519325
+2026-12-14 16:54:29.515 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448014,30.522010 to 50.447654,30.521827
+2026-12-14 16:54:29.516 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443649,30.519325 to 50.443302,30.519151
+2026-12-14 16:54:34.518 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447654,30.521827 to 50.447294,30.521647
+2026-12-14 16:54:34.520 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443302,30.519151 to 50.442955,30.518978
+2026-12-14 16:54:39.521 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447294,30.521647 to 50.446934,30.521467
+2026-12-14 16:54:39.523 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442955,30.518978 to 50.442608,30.518804
+2026-12-14 16:54:44.524 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446934,30.521467 to 50.446575,30.521287
+2026-12-14 16:54:44.525 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442608,30.518804 to 50.442261,30.518631
+2026-12-14 16:54:44.525 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 16:54:49.526 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442261,30.518631 to 50.441914,30.518457
+2026-12-14 16:54:49.527 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446575,30.521287 to 50.446215,30.521107
+2026-12-14 16:54:54.528 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446215,30.521107 to 50.445928,30.520928
+2026-12-14 16:54:54.529 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441914,30.518457 to 50.441567,30.518284
+2026-12-14 16:54:59.530 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441567,30.518284 to 50.441220,30.518110
+2026-12-14 16:54:59.531 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445928,30.520928 to 50.445748,30.520748
+2026-12-14 16:55:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:55:04.530 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445748,30.520748 to 50.445568,30.520568
+2026-12-14 16:55:04.531 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441220,30.518110 to 50.440873,30.517937
+2026-12-14 16:55:09.533 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445568,30.520568 to 50.445388,30.520388
+2026-12-14 16:55:09.535 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440873,30.517937 to 50.440526,30.517763
+2026-12-14 16:55:09.536 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 16:55:14.534 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445388,30.520388 to 50.445208,30.520208
+2026-12-14 16:55:14.535 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 16:55:14.536 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440526,30.517763 to 50.440179,30.517590
+2026-12-14 16:55:19.538 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445208,30.520208 to 50.445028,30.520028
+2026-12-14 16:55:19.539 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440179,30.517590 to 50.439832,30.517416
+2026-12-14 16:55:24.536 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445028,30.520028 to 50.444697,30.519848
+2026-12-14 16:55:24.577 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439832,30.517416 to 50.439485,30.517243
+2026-12-14 16:55:29.538 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444697,30.519848 to 50.444337,30.519669
+2026-12-14 16:55:29.539 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439485,30.517243 to 50.439138,30.517069
+2026-12-14 16:55:34.542 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444337,30.519669 to 50.443977,30.519489
+2026-12-14 16:55:34.543 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439138,30.517069 to 50.440160,30.517669
+2026-12-14 16:55:39.543 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443977,30.519489 to 50.443618,30.519309
+2026-12-14 16:55:39.544 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440160,30.517669 to 50.442086,30.518779
+2026-12-14 16:55:44.544 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443618,30.519309 to 50.443258,30.519129
+2026-12-14 16:55:44.546 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442086,30.518779 to 50.444012,30.519890
+2026-12-14 16:55:44.547 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 16:55:49.547 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443258,30.519129 to 50.442898,30.518949
+2026-12-14 16:55:49.548 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444012,30.519890 to 50.445938,30.521000
+2026-12-14 16:55:54.546 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442898,30.518949 to 50.442538,30.518769
+2026-12-14 16:55:54.548 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445938,30.521000 to 50.447863,30.522110
+2026-12-14 16:55:59.548 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442538,30.518769 to 50.442179,30.518589
+2026-12-14 16:55:59.549 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447863,30.522110 to 50.449789,30.523221
+2026-12-14 16:56:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:56:04.551 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442179,30.518589 to 50.441819,30.518410
+2026-12-14 16:56:04.553 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 16:56:04.554 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449789,30.523221 to 50.450100,30.523400
+2026-12-14 16:56:04.555 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 16:56:09.553 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441819,30.518410 to 50.441459,30.518230
+2026-12-14 16:56:14.557 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441459,30.518230 to 50.441100,30.518050
+2026-12-14 16:56:19.558 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441100,30.518050 to 50.440740,30.517870
+2026-12-14 16:56:24.556 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440740,30.517870 to 50.440380,30.517690
+2026-12-14 16:56:29.558 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440380,30.517690 to 50.440020,30.517510
+2026-12-14 16:56:29.560 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.450073,30.523382
+2026-12-14 16:56:34.561 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440020,30.517510 to 50.439661,30.517330
+2026-12-14 16:56:34.562 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450073,30.523382 to 50.449708,30.523139
+2026-12-14 16:56:39.562 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439661,30.517330 to 50.439301,30.517150
+2026-12-14 16:56:39.564 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449708,30.523139 to 50.449344,30.522896
+2026-12-14 16:56:44.565 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439301,30.517150 to 50.439326,30.517188
+2026-12-14 16:56:44.566 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449344,30.522896 to 50.448979,30.522653
+2026-12-14 16:56:49.566 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439326,30.517188 to 50.441323,30.518339
+2026-12-14 16:56:49.567 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448979,30.522653 to 50.448615,30.522410
+2026-12-14 16:56:54.569 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441323,30.518339 to 50.443319,30.519490
+2026-12-14 16:56:54.570 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448615,30.522410 to 50.448251,30.522167
+2026-12-14 16:56:59.570 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443319,30.519490 to 50.445316,30.520642
+2026-12-14 16:56:59.574 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448251,30.522167 to 50.447892,30.521946
+2026-12-14 16:57:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:57:04.575 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447892,30.521946 to 50.447545,30.521772
+2026-12-14 16:57:04.576 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445316,30.520642 to 50.447312,30.521793
+2026-12-14 16:57:09.576 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447312,30.521793 to 50.449309,30.522944
+2026-12-14 16:57:09.577 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447545,30.521772 to 50.447198,30.521599
+2026-12-14 16:57:14.578 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449309,30.522944 to 50.450100,30.523400
+2026-12-14 16:57:14.580 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447198,30.521599 to 50.446851,30.521425
+2026-12-14 16:57:19.580 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446851,30.521425 to 50.446504,30.521252
+2026-12-14 16:57:24.622 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446504,30.521252 to 50.446157,30.521078
+2026-12-14 16:57:24.623 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Online' changed from ON to OFF
+2026-12-14 16:57:29.584 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446157,30.521078 to 50.445905,30.520905
+2026-12-14 16:57:34.585 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445905,30.520905 to 50.445731,30.520731
+2026-12-14 16:57:39.587 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445731,30.520731 to 50.445558,30.520558
+2026-12-14 16:57:44.590 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445558,30.520558 to 50.445384,30.520384
+2026-12-14 16:57:49.591 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445384,30.520384 to 50.445211,30.520211
+2026-12-14 16:57:54.594 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445211,30.520211 to 50.445037,30.520037
+2026-12-14 16:57:59.595 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445037,30.520037 to 50.444728,30.519864
+2026-12-14 16:58:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:58:04.599 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444728,30.519864 to 50.444381,30.519690
+2026-12-14 16:58:09.599 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444381,30.519690 to 50.444034,30.519517
+2026-12-14 16:58:14.600 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444034,30.519517 to 50.443687,30.519343
+2026-12-14 16:58:19.603 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443687,30.519343 to 50.443340,30.519170
+2026-12-14 16:58:24.651 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443340,30.519170 to 50.442993,30.518996
+2026-12-14 16:58:29.606 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442993,30.518996 to 50.442646,30.518823
+2026-12-14 16:58:34.609 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442646,30.518823 to 50.442298,30.518649
+2026-12-14 16:58:39.611 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442298,30.518649 to 50.441951,30.518476
+2026-12-14 16:58:44.614 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441951,30.518476 to 50.441604,30.518302
+2026-12-14 16:58:49.614 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441604,30.518302 to 50.441257,30.518129
+2026-12-14 16:58:54.614 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441257,30.518129 to 50.440910,30.517955
+2026-12-14 16:58:59.616 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440910,30.517955 to 50.440563,30.517782
+2026-12-14 16:59:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 16:59:04.619 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440563,30.517782 to 50.440216,30.517608
+2026-12-14 16:59:09.622 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440216,30.517608 to 50.439869,30.517435
+2026-12-14 16:59:09.622 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 16:59:14.624 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439869,30.517435 to 50.439522,30.517261
+2026-12-14 16:59:19.627 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439522,30.517261 to 50.439175,30.517088
+2026-12-14 16:59:24.671 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439175,30.517088 to 50.439953,30.517549
+2026-12-14 16:59:29.629 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439953,30.517549 to 50.441879,30.518660
+2026-12-14 16:59:34.630 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441879,30.518660 to 50.443805,30.519770
+2026-12-14 16:59:34.631 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 16:59:39.640 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443805,30.519770 to 50.445730,30.520881
+2026-12-14 16:59:44.635 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445730,30.520881 to 50.447656,30.521991
+2026-12-14 16:59:44.636 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 16:59:49.639 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447656,30.521991 to 50.449582,30.523102
+2026-12-14 16:59:54.638 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449582,30.523102 to 50.450100,30.523400
+2026-12-14 17:00:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:00:19.653 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 17:00:24.694 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.449747,30.523165
+2026-12-14 17:00:24.695 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from ON to OFF
+2026-12-14 17:01:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:02:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:03:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:04:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:05:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:06:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:07:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:08:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:09:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:10:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:11:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:12:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:12:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Interval_Alert' changed from OFF to ON
+2026-12-14 17:12:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:12:00.113091547Z[Etc/UTC]] Алерт: інтервал між автобусами 16 хв > 15
+2026-12-14 17:12:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T16:51:00.113167239Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15 to [2026-12-14T17:12:00.113091547Z[Etc/UTC]] Алерт: інтервал між автобусами 16 хв > 15
+2026-12-14 17:13:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:13:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:13:00.114468350Z[Etc/UTC]] Алерт: інтервал між автобусами 18 хв > 15
+2026-12-14 17:13:00.118 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:12:00.113091547Z[Etc/UTC]] Алерт: інтервал між автобусами 16 хв > 15 to [2026-12-14T17:13:00.114468350Z[Etc/UTC]] Алерт: інтервал між автобусами 18 хв > 15
+2026-12-14 17:14:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:14:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:14:00.113790977Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15
+2026-12-14 17:14:00.117 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:13:00.114468350Z[Etc/UTC]] Алерт: інтервал між автобусами 18 хв > 15 to [2026-12-14T17:14:00.113790977Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15
+2026-12-14 17:15:00.113 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:15:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:15:00.112456223Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15
+2026-12-14 17:15:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:14:00.113790977Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15 to [2026-12-14T17:15:00.112456223Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15
+2026-12-14 17:16:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:16:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:16:00.113877570Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 17:16:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:15:00.112456223Z[Etc/UTC]] Алерт: інтервал між автобусами 19 хв > 15 to [2026-12-14T17:16:00.113877570Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15
+2026-12-14 17:17:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:17:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:17:00.113631270Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15
+2026-12-14 17:17:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:16:00.113877570Z[Etc/UTC]] Алерт: інтервал між автобусами 21 хв > 15 to [2026-12-14T17:17:00.113631270Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15
+2026-12-14 17:18:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:18:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:18:00.113180959Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15
+2026-12-14 17:18:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:17:00.113631270Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15 to [2026-12-14T17:18:00.113180959Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15
+2026-12-14 17:19:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:19:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:19:00.113439560Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15
+2026-12-14 17:19:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:18:00.113180959Z[Etc/UTC]] Алерт: інтервал між автобусами 22 хв > 15 to [2026-12-14T17:19:00.113439560Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15
+2026-12-14 17:20:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:20:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:20:00.113052803Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15
+2026-12-14 17:20:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:19:00.113439560Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15 to [2026-12-14T17:20:00.113052803Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15
+2026-12-14 17:21:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:21:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:21:00.113719137Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15
+2026-12-14 17:21:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:20:00.113052803Z[Etc/UTC]] Алерт: інтервал між автобусами 24 хв > 15 to [2026-12-14T17:21:00.113719137Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15
+2026-12-14 17:22:00.113 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:22:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:22:00.112921397Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15
+2026-12-14 17:22:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:21:00.113719137Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15 to [2026-12-14T17:22:00.112921397Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15
+2026-12-14 17:23:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:23:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:23:00.113990860Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15
+2026-12-14 17:23:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:22:00.112921397Z[Etc/UTC]] Алерт: інтервал між автобусами 26 хв > 15 to [2026-12-14T17:23:00.113990860Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15
+2026-12-14 17:24:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:24:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:24:00.113403887Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15
+2026-12-14 17:24:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:23:00.113990860Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15 to [2026-12-14T17:24:00.113403887Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15
+2026-12-14 17:25:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:25:00.116 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:25:00.114216369Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15
+2026-12-14 17:25:00.117 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:24:00.113403887Z[Etc/UTC]] Алерт: інтервал між автобусами 28 хв > 15 to [2026-12-14T17:25:00.114216369Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15
+2026-12-14 17:26:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:26:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:26:00.113389007Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15
+2026-12-14 17:26:00.116 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:25:00.114216369Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15 to [2026-12-14T17:26:00.113389007Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15
+2026-12-14 17:26:04.630 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.450100,30.523400 to 50.449642,30.523095
+2026-12-14 17:26:04.673 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Speed' changed from 36 to 39.3
+2026-12-14 17:26:04.674 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449747,30.523165 to 50.445250,30.520250
+2026-12-14 17:26:04.675 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 17:26:04.675 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Online' changed from OFF to ON
+2026-12-14 17:26:04.676 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Speed' changed from 34.7 to 45
+2026-12-14 17:26:04.676 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from OFF to ON
+2026-12-14 17:26:04.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450100,30.523400 to 50.440479,30.517740
+2026-12-14 17:26:04.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Speed' changed from 36.8 to 46.9
+2026-12-14 17:26:04.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:26:04.678 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Online' changed from OFF to ON
+2026-12-14 17:26:08.633 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449642,30.523095 to 50.449184,30.522789
+2026-12-14 17:26:08.635 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445250,30.520250 to 50.445000,30.520000
+2026-12-14 17:26:08.638 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 17:26:08.639 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440479,30.517740 to 50.439959,30.517479
+2026-12-14 17:26:12.640 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449184,30.522789 to 50.448726,30.522484
+2026-12-14 17:26:12.640 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445000,30.520000 to 50.444501,30.519750
+2026-12-14 17:26:12.641 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439959,30.517479 to 50.439438,30.517219
+2026-12-14 17:26:16.641 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448726,30.522484 to 50.448268,30.522179
+2026-12-14 17:26:16.642 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444501,30.519750 to 50.444001,30.519501
+2026-12-14 17:26:16.643 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 17:26:16.643 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439438,30.517219 to 50.439460,30.517265
+2026-12-14 17:26:20.642 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448268,30.522179 to 50.447819,30.521910
+2026-12-14 17:26:20.643 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444001,30.519501 to 50.443502,30.519251
+2026-12-14 17:26:20.644 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439460,30.517265 to 50.442350,30.518931
+2026-12-14 17:26:24.643 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447819,30.521910 to 50.447383,30.521692
+2026-12-14 17:26:24.644 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443502,30.519251 to 50.443002,30.519001
+2026-12-14 17:26:24.645 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442350,30.518931 to 50.445240,30.520598
+2026-12-14 17:26:28.644 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447383,30.521692 to 50.446947,30.521474
+2026-12-14 17:26:28.645 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443002,30.519001 to 50.442502,30.518751
+2026-12-14 17:26:28.646 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445240,30.520598 to 50.448130,30.522264
+2026-12-14 17:26:32.646 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446947,30.521474 to 50.446511,30.521255
+2026-12-14 17:26:32.646 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442502,30.518751 to 50.442003,30.518501
+2026-12-14 17:26:32.647 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448130,30.522264 to 50.450100,30.523400
+2026-12-14 17:26:36.650 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446511,30.521255 to 50.446075,30.521037
+2026-12-14 17:26:36.652 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442003,30.518501 to 50.441503,30.518251
+2026-12-14 17:26:40.650 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446075,30.521037 to 50.445819,30.520819
+2026-12-14 17:26:40.651 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441503,30.518251 to 50.441003,30.518002
+2026-12-14 17:26:40.651 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:26:44.652 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445819,30.520819 to 50.445601,30.520601
+2026-12-14 17:26:44.652 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:26:44.653 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441003,30.518002 to 50.440503,30.517752
+2026-12-14 17:26:44.654 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:26:48.653 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445601,30.520601 to 50.445383,30.520383
+2026-12-14 17:26:48.654 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440503,30.517752 to 50.440004,30.517502
+2026-12-14 17:26:48.655 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 17:26:48.655 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450100,30.523400 to 50.449839,30.523226
+2026-12-14 17:26:52.654 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445383,30.520383 to 50.445165,30.520165
+2026-12-14 17:26:52.655 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440004,30.517502 to 50.439504,30.517252
+2026-12-14 17:26:52.656 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449839,30.523226 to 50.449292,30.522861
+2026-12-14 17:26:56.657 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445165,30.520165 to 50.444894,30.519947
+2026-12-14 17:26:56.658 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439504,30.517252 to 50.439004,30.517002
+2026-12-14 17:26:56.660 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449292,30.522861 to 50.448745,30.522497
+2026-12-14 17:27:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command ON
+2026-12-14 17:27:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Alert_Log' received command [2026-12-14T17:27:00.113061868Z[Etc/UTC]] Алерт: інтервал між автобусами 31 хв > 15
+2026-12-14 17:27:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Alert_Log' changed from [2026-12-14T17:26:00.113389007Z[Etc/UTC]] Алерт: інтервал між автобусами 30 хв > 15 to [2026-12-14T17:27:00.113061868Z[Etc/UTC]] Алерт: інтервал між автобусами 31 хв > 15
+2026-12-14 17:27:00.657 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444894,30.519947 to 50.444458,30.519729
+2026-12-14 17:27:00.658 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448745,30.522497 to 50.448199,30.522132
+2026-12-14 17:27:00.659 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439004,30.517002 to 50.441749,30.518585
+2026-12-14 17:27:04.659 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444458,30.519729 to 50.444022,30.519511
+2026-12-14 17:27:04.660 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441749,30.518585 to 50.444522,30.520184
+2026-12-14 17:27:04.661 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448199,30.522132 to 50.447669,30.521834
+2026-12-14 17:27:08.661 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444022,30.519511 to 50.443586,30.519293
+2026-12-14 17:27:08.701 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444522,30.520184 to 50.447295,30.521783
+2026-12-14 17:27:08.702 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447669,30.521834 to 50.447148,30.521574
+2026-12-14 17:27:12.664 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443586,30.519293 to 50.443150,30.519075
+2026-12-14 17:27:12.665 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447295,30.521783 to 50.450069,30.523382
+2026-12-14 17:27:12.666 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447148,30.521574 to 50.446627,30.521314
+2026-12-14 17:27:16.664 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443150,30.519075 to 50.442714,30.518857
+2026-12-14 17:27:16.665 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450069,30.523382 to 50.450100,30.523400
+2026-12-14 17:27:16.666 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446627,30.521314 to 50.446106,30.521053
+2026-12-14 17:27:20.667 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442714,30.518857 to 50.442277,30.518639
+2026-12-14 17:27:20.668 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446106,30.521053 to 50.445793,30.520793
+2026-12-14 17:27:24.668 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442277,30.518639 to 50.441841,30.518421
+2026-12-14 17:27:24.672 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445793,30.520793 to 50.445532,30.520532
+2026-12-14 17:27:28.670 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441841,30.518421 to 50.441405,30.518203
+2026-12-14 17:27:28.672 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445532,30.520532 to 50.445272,30.520272
+2026-12-14 17:27:32.673 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441405,30.518203 to 50.440969,30.517984
+2026-12-14 17:27:32.675 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.449583,30.523055
+2026-12-14 17:27:32.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445272,30.520272 to 50.445012,30.520012
+2026-12-14 17:27:36.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440969,30.517984 to 50.440533,30.517766
+2026-12-14 17:27:36.677 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449583,30.523055 to 50.449058,30.522705
+2026-12-14 17:27:36.679 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445012,30.520012 to 50.444503,30.519751
+2026-12-14 17:27:36.679 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:27:40.679 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440533,30.517766 to 50.440097,30.517548
+2026-12-14 17:27:40.679 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449058,30.522705 to 50.448533,30.522355
+2026-12-14 17:27:40.680 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:27:40.680 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444503,30.519751 to 50.443982,30.519491
+2026-12-14 17:27:44.680 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440097,30.517548 to 50.439661,30.517330
+2026-12-14 17:27:44.681 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448533,30.522355 to 50.448009,30.522006
+2026-12-14 17:27:44.682 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443982,30.519491 to 50.443461,30.519231
+2026-12-14 17:27:48.684 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439661,30.517330 to 50.439224,30.517112
+2026-12-14 17:27:48.686 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448009,30.522006 to 50.447508,30.521754
+2026-12-14 17:27:48.687 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443461,30.519231 to 50.442941,30.518970
+2026-12-14 17:27:52.685 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439224,30.517112 to 50.440175,30.517677
+2026-12-14 17:27:52.685 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447508,30.521754 to 50.447009,30.521504
+2026-12-14 17:27:52.686 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442941,30.518970 to 50.442420,30.518710
+2026-12-14 17:27:56.687 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440175,30.517677 to 50.442595,30.519073
+2026-12-14 17:27:56.690 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447009,30.521504 to 50.446509,30.521255
+2026-12-14 17:27:56.691 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442420,30.518710 to 50.441899,30.518450
+2026-12-14 17:28:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:28:00.115 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Interval_Alert' changed from ON to OFF
+2026-12-14 17:28:00.687 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442595,30.519073 to 50.445016,30.520469
+2026-12-14 17:28:00.688 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446509,30.521255 to 50.446009,30.521005
+2026-12-14 17:28:00.688 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 17:28:00.689 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441899,30.518450 to 50.441378,30.518189
+2026-12-14 17:28:04.691 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445016,30.520469 to 50.447436,30.521864
+2026-12-14 17:28:04.693 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446009,30.521005 to 50.445755,30.520755
+2026-12-14 17:28:04.694 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441378,30.518189 to 50.440858,30.517929
+2026-12-14 17:28:08.692 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447436,30.521864 to 50.449857,30.523260
+2026-12-14 17:28:08.734 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445755,30.520755 to 50.445505,30.520505
+2026-12-14 17:28:08.735 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440858,30.517929 to 50.440337,30.517669
+2026-12-14 17:28:12.694 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449857,30.523260 to 50.450100,30.523400
+2026-12-14 17:28:12.695 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445505,30.520505 to 50.445255,30.520255
+2026-12-14 17:28:12.696 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440337,30.517669 to 50.439816,30.517408
+2026-12-14 17:28:16.696 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445255,30.520255 to 50.445005,30.520005
+2026-12-14 17:28:16.697 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439816,30.517408 to 50.439296,30.517148
+2026-12-14 17:28:20.699 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445005,30.520005 to 50.444511,30.519755
+2026-12-14 17:28:20.702 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439296,30.517148 to 50.440250,30.517720
+2026-12-14 17:28:24.698 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444511,30.519755 to 50.444011,30.519506
+2026-12-14 17:28:24.699 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440250,30.517720 to 50.443140,30.519387
+2026-12-14 17:28:28.698 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.450100,30.523400 to 50.449956,30.523304
+2026-12-14 17:28:28.702 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444011,30.519506 to 50.443512,30.519256
+2026-12-14 17:28:28.703 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443140,30.519387 to 50.446030,30.521053
+2026-12-14 17:28:28.703 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:28:32.700 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449956,30.523304 to 50.449498,30.522999
+2026-12-14 17:28:32.700 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443512,30.519256 to 50.443012,30.519006
+2026-12-14 17:28:32.701 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446030,30.521053 to 50.448920,30.522719
+2026-12-14 17:28:36.701 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449498,30.522999 to 50.449040,30.522694
+2026-12-14 17:28:36.702 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443012,30.519006 to 50.442512,30.518756
+2026-12-14 17:28:36.703 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448920,30.522719 to 50.450100,30.523400
+2026-12-14 17:28:40.703 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449040,30.522694 to 50.448582,30.522388
+2026-12-14 17:28:40.704 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442512,30.518756 to 50.442013,30.518506
+2026-12-14 17:28:44.704 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448582,30.522388 to 50.448125,30.522083
+2026-12-14 17:28:44.705 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442013,30.518506 to 50.441513,30.518256
+2026-12-14 17:28:48.706 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448125,30.522083 to 50.447682,30.521841
+2026-12-14 17:28:48.707 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441513,30.518256 to 50.441013,30.518007
+2026-12-14 17:28:52.707 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447682,30.521841 to 50.447246,30.521623
+2026-12-14 17:28:52.708 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441013,30.518007 to 50.440513,30.517757
+2026-12-14 17:28:52.710 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 17:28:52.710 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450100,30.523400 to 50.449690,30.523126
+2026-12-14 17:28:52.711 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:28:56.707 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447246,30.521623 to 50.446810,30.521405
+2026-12-14 17:28:56.709 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:28:56.711 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440513,30.517757 to 50.440014,30.517507
+2026-12-14 17:28:56.711 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449690,30.523126 to 50.449143,30.522762
+2026-12-14 17:29:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:29:00.709 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446810,30.521405 to 50.446374,30.521187
+2026-12-14 17:29:00.710 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 17:29:00.711 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440014,30.517507 to 50.439514,30.517257
+2026-12-14 17:29:00.712 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449143,30.522762 to 50.448596,30.522397
+2026-12-14 17:29:04.711 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446374,30.521187 to 50.445969,30.520969
+2026-12-14 17:29:04.713 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439514,30.517257 to 50.439014,30.517007
+2026-12-14 17:29:04.715 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448596,30.522397 to 50.448049,30.522033
+2026-12-14 17:29:08.716 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445969,30.520969 to 50.445751,30.520751
+2026-12-14 17:29:08.760 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448049,30.522033 to 50.447526,30.521763
+2026-12-14 17:29:08.760 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439014,30.517007 to 50.441693,30.518553
+2026-12-14 17:29:12.718 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445751,30.520751 to 50.445533,30.520533
+2026-12-14 17:29:12.719 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441693,30.518553 to 50.444467,30.520152
+2026-12-14 17:29:12.719 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447526,30.521763 to 50.447006,30.521503
+2026-12-14 17:29:12.720 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Online' changed from ON to OFF
+2026-12-14 17:29:16.719 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444467,30.520152 to 50.447240,30.521751
+2026-12-14 17:29:16.721 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445533,30.520533 to 50.445315,30.520315
+2026-12-14 17:29:16.722 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447006,30.521503 to 50.446485,30.521242
+2026-12-14 17:29:16.723 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:29:20.720 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445315,30.520315 to 50.445097,30.520097
+2026-12-14 17:29:20.721 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447240,30.521751 to 50.450013,30.523350
+2026-12-14 17:29:20.722 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446485,30.521242 to 50.445982,30.520982
+2026-12-14 17:29:24.720 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445097,30.520097 to 50.444757,30.519879
+2026-12-14 17:29:24.721 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450013,30.523350 to 50.450100,30.523400
+2026-12-14 17:29:24.721 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445982,30.520982 to 50.445722,30.520722
+2026-12-14 17:29:28.722 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444757,30.519879 to 50.444321,30.519661
+2026-12-14 17:29:28.723 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445722,30.520722 to 50.445461,30.520461
+2026-12-14 17:29:32.723 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444321,30.519661 to 50.443885,30.519443
+2026-12-14 17:29:32.724 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445461,30.520461 to 50.445201,30.520201
+2026-12-14 17:29:36.725 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443885,30.519443 to 50.443449,30.519224
+2026-12-14 17:29:36.726 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445201,30.520201 to 50.444881,30.519941
+2026-12-14 17:29:40.727 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443449,30.519224 to 50.443013,30.519006
+2026-12-14 17:29:40.728 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.449593,30.523062
+2026-12-14 17:29:40.728 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444881,30.519941 to 50.444360,30.519680
+2026-12-14 17:29:44.729 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 17:29:44.730 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443013,30.519006 to 50.442577,30.518788
+2026-12-14 17:29:44.731 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449593,30.523062 to 50.449068,30.522712
+2026-12-14 17:29:44.731 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444360,30.519680 to 50.443840,30.519420
+2026-12-14 17:29:48.733 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442577,30.518788 to 50.442141,30.518570
+2026-12-14 17:29:48.733 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449068,30.522712 to 50.448544,30.522362
+2026-12-14 17:29:48.734 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443840,30.519420 to 50.443319,30.519160
+2026-12-14 17:29:48.735 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:29:52.733 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442141,30.518570 to 50.441704,30.518352
+2026-12-14 17:29:52.734 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448544,30.522362 to 50.448019,30.522013
+2026-12-14 17:29:52.735 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 17:29:52.736 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443319,30.519160 to 50.442798,30.518899
+2026-12-14 17:29:56.733 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448019,30.522013 to 50.447518,30.521759
+2026-12-14 17:29:56.734 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441704,30.518352 to 50.441268,30.518134
+2026-12-14 17:29:56.735 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442798,30.518899 to 50.442278,30.518639
+2026-12-14 17:30:00.113 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:30:00.734 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441268,30.518134 to 50.440832,30.517916
+2026-12-14 17:30:00.735 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447518,30.521759 to 50.447019,30.521509
+2026-12-14 17:30:00.737 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442278,30.518639 to 50.441757,30.518378
+2026-12-14 17:30:04.736 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440832,30.517916 to 50.440396,30.517698
+2026-12-14 17:30:04.751 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447019,30.521509 to 50.446519,30.521260
+2026-12-14 17:30:04.783 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441757,30.518378 to 50.441236,30.518118
+2026-12-14 17:30:08.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440396,30.517698 to 50.439960,30.517480
+2026-12-14 17:30:08.745 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446519,30.521260 to 50.446019,30.521010
+2026-12-14 17:30:08.746 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441236,30.518118 to 50.440715,30.517858
+2026-12-14 17:30:12.739 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439960,30.517480 to 50.439524,30.517262
+2026-12-14 17:30:12.741 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446019,30.521010 to 50.445760,30.520760
+2026-12-14 17:30:12.742 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440715,30.517858 to 50.440195,30.517597
+2026-12-14 17:30:12.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:30:16.742 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445760,30.520760 to 50.445510,30.520510
+2026-12-14 17:30:16.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439524,30.517262 to 50.439088,30.517044
+2026-12-14 17:30:16.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440195,30.517597 to 50.439674,30.517337
+2026-12-14 17:30:20.742 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445510,30.520510 to 50.445260,30.520260
+2026-12-14 17:30:20.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439674,30.517337 to 50.439153,30.517077
+2026-12-14 17:30:20.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439088,30.517044 to 50.440934,30.518115
+2026-12-14 17:30:24.741 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440934,30.518115 to 50.443355,30.519511
+2026-12-14 17:30:24.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445260,30.520260 to 50.445010,30.520010
+2026-12-14 17:30:24.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439153,30.517077 to 50.441039,30.518176
+2026-12-14 17:30:28.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443355,30.519511 to 50.445775,30.520907
+2026-12-14 17:30:28.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445010,30.520010 to 50.444521,30.519760
+2026-12-14 17:30:28.745 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441039,30.518176 to 50.443929,30.519842
+2026-12-14 17:30:32.743 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445775,30.520907 to 50.448196,30.522302
+2026-12-14 17:30:32.744 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444521,30.519760 to 50.444021,30.519511
+2026-12-14 17:30:32.746 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443929,30.519842 to 50.446819,30.521508
+2026-12-14 17:30:32.747 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:30:36.746 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444021,30.519511 to 50.443522,30.519261
+2026-12-14 17:30:36.748 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448196,30.522302 to 50.450100,30.523400
+2026-12-14 17:30:36.749 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446819,30.521508 to 50.449709,30.523175
+2026-12-14 17:30:40.748 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443522,30.519261 to 50.443022,30.519011
+2026-12-14 17:30:40.750 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449709,30.523175 to 50.450100,30.523400
+2026-12-14 17:30:44.750 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443022,30.519011 to 50.442522,30.518761
+2026-12-14 17:30:48.751 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442522,30.518761 to 50.442023,30.518511
+2026-12-14 17:30:48.752 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:30:52.752 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442023,30.518511 to 50.441523,30.518261
+2026-12-14 17:30:52.754 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Online' changed from ON to OFF
+2026-12-14 17:30:52.755 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450100,30.523400 to 50.450087,30.523391
+2026-12-14 17:30:56.752 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441523,30.518261 to 50.441023,30.518012
+2026-12-14 17:30:56.753 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450087,30.523391 to 50.449540,30.523027
+2026-12-14 17:30:56.756 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.450100,30.523400 to 50.449813,30.523208
+2026-12-14 17:31:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:31:00.754 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449813,30.523208 to 50.449355,30.522903
+2026-12-14 17:31:00.756 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441023,30.518012 to 50.440523,30.517762
+2026-12-14 17:31:00.757 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449540,30.523027 to 50.448993,30.522662
+2026-12-14 17:31:04.755 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449355,30.522903 to 50.448897,30.522598
+2026-12-14 17:31:04.756 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440523,30.517762 to 50.440024,30.517512
+2026-12-14 17:31:04.757 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448993,30.522662 to 50.448447,30.522298
+2026-12-14 17:31:08.756 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448897,30.522598 to 50.448439,30.522293
+2026-12-14 17:31:08.800 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440024,30.517512 to 50.439524,30.517262
+2026-12-14 17:31:08.801 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448447,30.522298 to 50.447905,30.521952
+2026-12-14 17:31:12.758 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448439,30.522293 to 50.447982,30.521991
+2026-12-14 17:31:12.758 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439524,30.517262 to 50.439024,30.517012
+2026-12-14 17:31:12.759 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447905,30.521952 to 50.447384,30.521692
+2026-12-14 17:31:16.760 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447982,30.521991 to 50.447546,30.521773
+2026-12-14 17:31:16.764 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439024,30.517012 to 50.441638,30.518521
+2026-12-14 17:31:16.765 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447384,30.521692 to 50.446863,30.521432
+2026-12-14 17:31:20.768 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447546,30.521773 to 50.447109,30.521555
+2026-12-14 17:31:20.768 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441638,30.518521 to 50.444411,30.520120
+2026-12-14 17:31:20.769 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446863,30.521432 to 50.446343,30.521171
+2026-12-14 17:31:24.768 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447109,30.521555 to 50.446673,30.521337
+2026-12-14 17:31:24.769 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444411,30.520120 to 50.447184,30.521719
+2026-12-14 17:31:24.771 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446343,30.521171 to 50.445911,30.520911
+2026-12-14 17:31:28.769 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446673,30.521337 to 50.446237,30.521119
+2026-12-14 17:31:28.770 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 17:31:28.771 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447184,30.521719 to 50.449958,30.523318
+2026-12-14 17:31:28.772 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445911,30.520911 to 50.445651,30.520651
+2026-12-14 17:31:32.771 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446237,30.521119 to 50.445901,30.520901
+2026-12-14 17:31:32.772 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449958,30.523318 to 50.450100,30.523400
+2026-12-14 17:31:32.773 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445651,30.520651 to 50.445390,30.520390
+2026-12-14 17:31:36.774 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445901,30.520901 to 50.445682,30.520682
+2026-12-14 17:31:36.775 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445390,30.520390 to 50.445130,30.520130
+2026-12-14 17:31:40.775 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445682,30.520682 to 50.445464,30.520464
+2026-12-14 17:31:40.776 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445130,30.520130 to 50.444739,30.519869
+2026-12-14 17:31:44.775 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445464,30.520464 to 50.445246,30.520246
+2026-12-14 17:31:44.775 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from OPEN to CLOSED
+2026-12-14 17:31:44.776 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from ON to OFF
+2026-12-14 17:31:44.777 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444739,30.519869 to 50.444218,30.519609
+2026-12-14 17:31:48.777 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.449604,30.523069
+2026-12-14 17:31:48.778 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445246,30.520246 to 50.445028,30.520028
+2026-12-14 17:31:48.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444218,30.519609 to 50.443698,30.519349
+2026-12-14 17:31:52.778 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.445028,30.520028 to 50.444620,30.519810
+2026-12-14 17:31:52.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449604,30.523069 to 50.449079,30.522719
+2026-12-14 17:31:52.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443698,30.519349 to 50.443177,30.519088
+2026-12-14 17:31:56.777 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444620,30.519810 to 50.444184,30.519592
+2026-12-14 17:31:56.778 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449079,30.522719 to 50.448554,30.522369
+2026-12-14 17:31:56.778 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from OFF to ON
+2026-12-14 17:31:56.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443177,30.519088 to 50.442656,30.518828
+2026-12-14 17:32:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:32:00.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444184,30.519592 to 50.443748,30.519374
+2026-12-14 17:32:00.779 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448554,30.522369 to 50.448030,30.522020
+2026-12-14 17:32:00.780 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:32:00.781 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442656,30.518828 to 50.442135,30.518568
+2026-12-14 17:32:00.781 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:32:04.781 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.448030,30.522020 to 50.447528,30.521764
+2026-12-14 17:32:04.781 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443748,30.519374 to 50.443312,30.519156
+2026-12-14 17:32:04.782 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.442135,30.518568 to 50.441615,30.518307
+2026-12-14 17:32:08.782 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.443312,30.519156 to 50.442876,30.518938
+2026-12-14 17:32:08.827 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447528,30.521764 to 50.447029,30.521514
+2026-12-14 17:32:08.828 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441615,30.518307 to 50.441094,30.518047
+2026-12-14 17:32:12.785 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447029,30.521514 to 50.446529,30.521265
+2026-12-14 17:32:12.787 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442876,30.518938 to 50.442440,30.518720
+2026-12-14 17:32:12.787 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441094,30.518047 to 50.440573,30.517787
+2026-12-14 17:32:16.786 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442440,30.518720 to 50.442004,30.518502
+2026-12-14 17:32:16.787 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446529,30.521265 to 50.446029,30.521015
+2026-12-14 17:32:16.788 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440573,30.517787 to 50.440052,30.517526
+2026-12-14 17:32:20.788 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.446029,30.521015 to 50.445765,30.520765
+2026-12-14 17:32:20.789 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.442004,30.518502 to 50.441568,30.518284
+2026-12-14 17:32:20.790 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.440052,30.517526 to 50.439532,30.517266
+2026-12-14 17:32:24.786 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441568,30.518284 to 50.441131,30.518066
+2026-12-14 17:32:24.787 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445765,30.520765 to 50.445515,30.520515
+2026-12-14 17:32:24.788 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439532,30.517266 to 50.439011,30.517006
+2026-12-14 17:32:28.789 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441131,30.518066 to 50.440695,30.517848
+2026-12-14 17:32:28.790 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445515,30.520515 to 50.445265,30.520265
+2026-12-14 17:32:28.791 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.439011,30.517006 to 50.441829,30.518631
+2026-12-14 17:32:28.792 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from CLOSED to OPEN
+2026-12-14 17:32:32.790 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440695,30.517848 to 50.440259,30.517630
+2026-12-14 17:32:32.791 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445265,30.520265 to 50.445015,30.520015
+2026-12-14 17:32:32.792 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.441829,30.518631 to 50.444719,30.520297
+2026-12-14 17:32:36.791 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.440259,30.517630 to 50.439823,30.517411
+2026-12-14 17:32:36.794 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.445015,30.520015 to 50.444531,30.519765
+2026-12-14 17:32:36.795 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444719,30.520297 to 50.447609,30.521964
+2026-12-14 17:32:40.793 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439823,30.517411 to 50.439387,30.517193
+2026-12-14 17:32:40.794 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from OPEN to CLOSED
+2026-12-14 17:32:40.794 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444531,30.519765 to 50.444031,30.519516
+2026-12-14 17:32:40.795 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447609,30.521964 to 50.450100,30.523400
+2026-12-14 17:32:44.795 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439387,30.517193 to 50.439273,30.517158
+2026-12-14 17:32:44.798 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444031,30.519516 to 50.443532,30.519266
+2026-12-14 17:32:48.803 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.439273,30.517158 to 50.441694,30.518553
+2026-12-14 17:32:48.806 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443532,30.519266 to 50.443032,30.519016
+2026-12-14 17:32:52.808 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.441694,30.518553 to 50.444115,30.519949
+2026-12-14 17:32:52.809 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.443032,30.519016 to 50.442532,30.518766
+2026-12-14 17:32:52.811 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Online' changed from ON to OFF
+2026-12-14 17:32:56.808 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.444115,30.519949 to 50.446535,30.521345
+2026-12-14 17:32:56.810 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442532,30.518766 to 50.442033,30.518516
+2026-12-14 17:32:56.810 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.450100,30.523400 to 50.449938,30.523292
+2026-12-14 17:33:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:33:00.810 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446535,30.521345 to 50.448956,30.522740
+2026-12-14 17:33:00.811 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.442033,30.518516 to 50.441533,30.518266
+2026-12-14 17:33:00.812 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449938,30.523292 to 50.449391,30.522927
+2026-12-14 17:33:04.812 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448956,30.522740 to 50.450100,30.523400
+2026-12-14 17:33:04.813 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441533,30.518266 to 50.441033,30.518017
+2026-12-14 17:33:04.814 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.449391,30.522927 to 50.448844,30.522563
+2026-12-14 17:33:08.854 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441033,30.518017 to 50.440533,30.517767
+2026-12-14 17:33:08.856 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448844,30.522563 to 50.448297,30.522198
+2026-12-14 17:33:12.816 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440533,30.517767 to 50.440034,30.517517
+2026-12-14 17:33:12.817 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.448297,30.522198 to 50.447762,30.521881
+2026-12-14 17:33:16.817 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.440034,30.517517 to 50.439534,30.517267
+2026-12-14 17:33:16.818 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447762,30.521881 to 50.447242,30.521621
+2026-12-14 17:33:20.818 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439534,30.517267 to 50.439034,30.517017
+2026-12-14 17:33:20.819 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Door' changed from CLOSED to OPEN
+2026-12-14 17:33:20.820 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.447242,30.521621 to 50.446721,30.521360
+2026-12-14 17:33:20.820 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Online' changed from OFF to ON
+2026-12-14 17:33:24.818 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.439034,30.517017 to 50.441582,30.518489
+2026-12-14 17:33:24.819 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.450100,30.523400 to 50.449669,30.523113
+2026-12-14 17:33:24.820 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Online' changed from OFF to ON
+2026-12-14 17:33:24.821 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446721,30.521360 to 50.446200,30.521100
+2026-12-14 17:33:28.821 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449669,30.523113 to 50.449211,30.522807
+2026-12-14 17:33:28.822 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.441582,30.518489 to 50.444356,30.520088
+2026-12-14 17:33:28.822 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Door' changed from CLOSED to OPEN
+2026-12-14 17:33:28.823 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.446200,30.521100 to 50.445840,30.520840
+2026-12-14 17:33:32.823 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.449211,30.522807 to 50.448753,30.522502
+2026-12-14 17:33:32.824 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.444356,30.520088 to 50.447129,30.521687
+2026-12-14 17:33:32.825 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445840,30.520840 to 50.445579,30.520579
+2026-12-14 17:33:36.825 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448753,30.522502 to 50.448295,30.522197
+2026-12-14 17:33:36.826 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.447129,30.521687 to 50.449902,30.523286
+2026-12-14 17:33:36.827 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445579,30.520579 to 50.445319,30.520319
+2026-12-14 17:33:40.827 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.448295,30.522197 to 50.447845,30.521922
+2026-12-14 17:33:40.828 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.449902,30.523286 to 50.450100,30.523400
+2026-12-14 17:33:40.828 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445319,30.520319 to 50.445059,30.520059
+2026-12-14 17:33:44.829 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447845,30.521922 to 50.447409,30.521704
+2026-12-14 17:33:44.830 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.445059,30.520059 to 50.444597,30.519798
+2026-12-14 17:33:48.832 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.447409,30.521704 to 50.446973,30.521486
+2026-12-14 17:33:48.834 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444597,30.519798 to 50.444076,30.519538
+2026-12-14 17:33:48.834 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Door' changed from OPEN to CLOSED
+2026-12-14 17:33:52.834 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446973,30.521486 to 50.446536,30.521268
+2026-12-14 17:33:52.834 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.444076,30.519538 to 50.443555,30.519278
+2026-12-14 17:33:56.833 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus1_Location' changed from 50.446536,30.521268 to 50.446100,30.521050
+2026-12-14 17:33:56.834 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus2_Location' changed from 50.450100,30.523400 to 50.449614,30.523076
+2026-12-14 17:33:56.835 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Bus3_Location' changed from 50.443555,30.519278 to 50.443035,30.519017
+2026-12-14 17:34:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:35:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:36:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:37:00.115 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF
+2026-12-14 17:38:00.114 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Interval_Alert' received command OFF

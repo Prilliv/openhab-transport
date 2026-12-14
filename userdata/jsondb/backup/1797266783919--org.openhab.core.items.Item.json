@@ -1,0 +1,102 @@
+{
+  "Bus1_Door": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "String",
+      "tags": [],
+      "label": "Автобус 1 двері",
+      "category": "door"
+    }
+  },
+  "Bus1_Location": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Location",
+      "tags": [],
+      "label": "Автобус 1 позиція",
+      "category": "bus"
+    }
+  },
+  "Bus1_Online": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Switch",
+      "tags": [],
+      "label": "Автобус 1 онлайн",
+      "category": "network"
+    }
+  },
+  "Bus1_Speed": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Number",
+      "tags": [],
+      "label": "Автобус 1 швидкість",
+      "category": "speed"
+    }
+  },
+  "Bus2_Door": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "String",
+      "tags": [],
+      "label": "Автобус 2 двері",
+      "category": "door"
+    }
+  },
+  "Bus2_Location": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Location",
+      "tags": [],
+      "label": "Автобус 2 позиція",
+      "category": "bus"
+    }
+  },
+  "Bus2_Online": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Switch",
+      "tags": [],
+      "label": "Автобус 2 онлайн",
+      "category": "network"
+    }
+  },
+  "Bus2_Speed": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Number",
+      "tags": [],
+      "label": "Автобус 2 швидкість",
+      "category": "speed"
+    }
+  },
+  "Bus3_Location": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Location",
+      "tags": [],
+      "label": "Автобус 3 позиція",
+      "category": "bus"
+    }
+  },
+  "Bus3_Speed": {
+    "class": "org.openhab.core.items.ManagedItemProvider$PersistedItem",
+    "value": {
+      "groupNames": [],
+      "itemType": "Number",
+      "tags": [],
+      "label": "Автобус 3 швидкість",
+      "category": "speed"
+    }
+  }
+}

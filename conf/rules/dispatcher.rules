@@ -1,0 +1,52 @@
+import java.time.ZonedDateTime
+import java.time.temporal.ChronoUnit
+
+var ZonedDateTime lastBusTime = null
+val int INTERVAL_MINUTES = 15
+
+rule "Перевірка інтервалу між автобусами"
+when
+    Time cron "0 */1 * * * ?"  // кожну хвилину
+then
+    val now = ZonedDateTime.now()
+    if (lastBusTime === null) {
+        lastBusTime = now
+        return
+    }
+    val minutes = ChronoUnit.MINUTES.between(lastBusTime, now)
+    if (minutes > INTERVAL_MINUTES) {
+        Interval_Alert.sendCommand(ON)
+        Alert_Log.sendCommand("[" + now + "] Алерт: інтервал між автобусами " + minutes + " хв > " + INTERVAL_MINUTES)
+        logWarn("Dispatcher", "Interval alert: " + minutes + " min")
+    } else {
+        Interval_Alert.sendCommand(OFF)
+    }
+    // Оновлюємо lastBusTime приблизно, якщо є онлайн автобуси (симуляція)
+    if (Bus1_Online.state == ON || Bus2_Online.state == ON || Bus3_Online.state == ON) {
+        lastBusTime = now.minusMinutes(5)  // симуляція проходження
+    }
+end
+
+rule "Алерт втрати зв'язку з автобусом"
+when
+    Item Bus1_Online changed to OFF or
+    Item Bus2_Online changed to OFF or
+    Item Bus3_Online changed to OFF
+then
+    val bus = triggeringItem.name.replace("_Online", "")
+    Alert_Log.sendCommand("[" + now + "] Алерт: " + bus + " offline!")
+    logWarn("Dispatcher", bus + " went offline")
+end
+
+rule "Оновлення lastUpdate при зміні даних"
+when
+    Item Bus1_Speed changed or
+    Item Bus1_Location changed or
+    Item Bus2_Speed changed or
+    Item Bus2_Location changed or
+    Item Bus3_Speed changed or
+    Item Bus3_Location changed
+then
+    // Можна додати перевірку таймауту через expire binding або тут
+    logInfo("Dispatcher", "Data update for " + triggeringItem.name)
+end

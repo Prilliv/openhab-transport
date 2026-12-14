@@ -1,0 +1,69 @@
+component: oh-layout-page
+config:
+  label: Маршрут
+  sidebar: true
+slots:
+  default:
+    - component: oh-block
+      config:
+        title: Автобуси
+      slots:
+        default:
+          - component: oh-list-card
+            config: {}
+            slots:
+              default:
+                - component: oh-list-item
+                  config:
+                    title: Автобус 1
+                    subtitle: =items.Bus1_Speed.state + " км/год | " + items.Bus1_Door.state
+                    icon: oh:bus
+                    badge: =items.Bus1_Online.state
+                - component: oh-list-item
+                  config:
+                    title: Автобус 2
+                    subtitle: =items.Bus2_Speed.state + " км/год | " + items.Bus2_Door.state
+                    icon: oh:bus
+                    badge: =items.Bus2_Online.state
+                - component: oh-list-item
+                  config:
+                    title: Автобус 3
+                    subtitle: =items.Bus3_Speed.state + " км/год | " + items.Bus3_Door.state
+                    icon: oh:bus
+                    badge: =items.Bus3_Online.state
+    - component: oh-block
+      config:
+        title: Табло зупинок
+      slots:
+        default:
+          - component: oh-label-card
+            config:
+              title: Зупинка Центральна
+              item: Stop1_Board
+          - component: oh-label-card
+            config:
+              title: Зупинка Південна
+              item: Stop2_Board
+    - component: oh-block
+      config:
+        title: Алерти
+      slots:
+        default:
+          - component: oh-label-card
+            config:
+              title: Алерт інтервалу
+              item: Interval_Alert
+          - component: oh-label-card
+            config:
+              title: Журнал
+              item: Alert_Log
+    - component: oh-block
+      config:
+        title: Графік швидкості Автобус 1
+      slots:
+        default:
+          - component: oh-chart
+            config:
+              chartType: line
+              period: 1h
+              item: Bus1_Speed

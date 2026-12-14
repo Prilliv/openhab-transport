@@ -1,0 +1,27 @@
+Group gBuses "Автобуси" <bus>
+Group gAlerts "Алерти" <alarm>
+
+Location Bus1_Location "Автобус 1 позиція" <bus> (gBuses) { channel="mqtt:topic:bus1:location" }
+Number Bus1_Speed "Автобус 1 швидкість [%.1f км/год]" <speed> (gBuses) { channel="mqtt:topic:bus1:speed" }
+String Bus1_Door "Автобус 1 двері" <door> (gBuses) { channel="mqtt:topic:bus1:door" }
+Switch Bus1_Online "Автобус 1 онлайн" <network> (gBuses) { channel="mqtt:topic:bus1:online" }
+
+Location Bus2_Location "Автобус 2 позиція" <bus> (gBuses) { channel="mqtt:topic:bus2:location" }
+Number Bus2_Speed "Автобус 2 швидкість [%.1f км/год]" <speed> (gBuses) { channel="mqtt:topic:bus2:speed" }
+String Bus2_Door "Автобус 2 двері" <door> (gBuses) { channel="mqtt:topic:bus2:door" }
+Switch Bus2_Online "Автобус 2 онлайн" <network> (gBuses) { channel="mqtt:topic:bus2:online" }
+
+Location Bus3_Location "Автобус 3 позиція" <bus> (gBuses) { channel="mqtt:topic:bus3:location" }
+Number Bus3_Speed "Автобус 3 швидкість [%.1f км/год]" <speed> (gBuses) { channel="mqtt:topic:bus3:speed" }
+String Bus3_Door "Автобус 3 двері" <door> (gBuses) { channel="mqtt:topic:bus3:door" }
+Switch Bus3_Online "Автобус 3 онлайн" <network> (gBuses) { channel="mqtt:topic:bus3:online" }
+
+String Stop1_Board "Табло Зупинка Центральна" <text> { channel="mqtt:topic:stops:stop1board" }
+String Stop2_Board "Табло Зупинка Південна" <text> { channel="mqtt:topic:stops:stop2board" }
+
+Switch Interval_Alert "Алерт інтервалу >15 хв" <alarm> (gAlerts)
+String Alert_Log "Журнал алертів" <log>
+Number Max_Interval "Макс. інтервал [%.0f хв]" <time> (gAlerts)
+
+Location Stop1_Location "Зупинка Центральна" <busstop>
+Location Stop2_Location "Зупинка Південна" <busstop>
