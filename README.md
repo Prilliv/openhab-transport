@@ -1,6 +1,3 @@
-# Диспетчерська громадського транспорту  
-openHAB 4.x + Mosquitto (Docker)
-
 Панель диспетчера маршруту: автобуси на карті, табло зупинок, контроль інтервалу та втрати зв’язку.
 
 ## Архітектура
@@ -79,40 +76,6 @@ openhab-transport/
 └── README.md
 ```
 
-## Запуск
-
-1. Розпакувати та перейти в каталог:
-   ```bash
-   cd openhab-transport
-   mkdir -p userdata addons mosquitto/data mosquitto/log
-   ```
-
-2. Запустити контейнери:
-   ```bash
-   docker compose up -d
-   ```
-
-3. Відкрити http://localhost:8080  
-   Встановити аддони:
-   - MQTT Binding
-   - RRD4j Persistence  
-   Потім: `docker compose restart openhab`
-
-4. Things створюються з `conf/things/`.  
-   Items можна завантажити з файлу або створити вручну через UI і прив’язати до каналів MQTT.
-
-5. Сторінки MainUI:
-   - **Карта** — Create map view, додати маркери на `Bus1_Location`, `Bus2_Location`, `Bus3_Location`.  
-     Tile Layer: `https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`
-   - **Маршрут** — Create layout, Label Cell з Footer `=items.BusN_Speed.displayState` тощо.
-
-6. Запустити емулятор:
-   ```bash
-   cd emulator
-   pip install -r requirements.txt
-   python bus_emulator.py
-   ```
-
 ## Емулятор
 
 `emulator/bus_emulator.py` симулює 3 автобуси:
@@ -124,9 +87,3 @@ openhab-transport/
 
 RRD4j зберігає швидкості (`Bus1_Speed` та ін.) зі стратегіями `everyChange` + `everyMinute`.  
 Графік можна додати на сторінку «Маршрут» через Chart widget.
-
-## Примітки
-
-- Для продакшену замініть емулятор на реальні MQTT-джерела.
-- Алерти пишуться в `Alert_Log`.
-- Координати маршруту — демонстраційні.
